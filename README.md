@@ -4,6 +4,14 @@
 
 > Anonymous research manuscript
 
+## Summary
+
+TRACE-Q is a post-training ternary quantization framework for heterogeneous language models. It models how quantization error can propagate through different architectural components, then allocates a quantization budget with topology-aware risk control.
+
+- Identifies architecture-specific quantization risk across attention, recurrent state, expert routing, and multimodal components.
+- Uses controlled ternary quantization to balance compression efficiency and model quality.
+- Targets practical, structure-aware deployment of heterogeneous language models.
+
 ## Paper
 
 - [Read the paper (PDF)](./TRACE-Q.pdf)
